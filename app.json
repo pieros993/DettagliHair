@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "dettagli-hair-studio",
-    "slug": "dettaglihair",
-    "scheme": "dettagliapp",
-    "version": "1.0.0",
+    "name": "Dettagli Hair Studio",
+    "slug": "dettagli-hair-studio",
+    "scheme": "dettaglihairstudio",
+    "version": "0.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -14,10 +14,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "it.dettaglihairstudio.app"
     },
     "android": {
-      "package": "com.dettagliostudio.app",
+      "package": "it.dettaglihairstudio.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
